@@ -169,10 +169,11 @@ function renderClaims() {
         item.innerHTML = `
             <div>
                 <strong>Claim #${claim.id}</strong><br>
-                <small>${claim.reason}</small>
+                <small></small>
             </div>
             <div class="badge ${badgeClass}">${claim.status}</div>
         `;
+        item.querySelector('small').textContent = claim.reason;
         list.appendChild(item);
     });
 }
