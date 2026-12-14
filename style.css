@@ -121,7 +121,7 @@ input, select, textarea {
 }
 
 input:focus, select:focus, textarea:focus {
-    outline: none;
+    outline: 2px solid var(--primary-dark);
     border-color: var(--primary);
     box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.2);
 }
@@ -267,7 +267,16 @@ input:focus, select:focus, textarea:focus {
 }
 
 .toggle input {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    opacity: 0;
+}
+
+.toggle input:focus+.slider {
+    outline: 2px solid var(--primary-dark);
+    outline-offset: 2px;
 }
 
 .slider {
